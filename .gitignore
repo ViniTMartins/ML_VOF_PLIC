@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*~
+# Large generated datasets (data.csv is ~220 MB, over GitHub's 100 MB file limit).
+# Regenerate with FillCsv.py or host them elsewhere (Zenodo, Release asset, Git LFS).
+data.csv
+validation.csv

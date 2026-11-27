@@ -1,0 +1,6 @@
+numpy
+pandas
+torch
+matplotlib
+sympy
+numba   # optional: speeds up vof_elvira_ml.py
