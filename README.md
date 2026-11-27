@@ -23,7 +23,7 @@ Scripts read and write relative to the working directory, so run them from the p
 ## Data
 
 `data.csv` (~220 MB) and `validation.csv` (~60 MB) are not tracked in git. Regenerate them
-with `FillCsv.py`, or download them from: _(add link)_. `sin.csv` (test set) is included.
+with `FillCsv.py`, or download them from: https://1drv.ms/u/c/37c52aecc26b5a98/IQAPVNs64FdTRZTfmW5Ox_d-AUGmI4jE98u0ISiBdyo1coc?e=UOCfGX. `sin.csv` (test set) is included.
 Columns: `v00 … v22` (3×3 volume fractions), `normalx`, `normaly`, `kappa`.
 
 ## Checkpoints
